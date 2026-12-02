@@ -2,8 +2,8 @@ package software.ulpgc;
 
 public class Main {
     public static void main(String[] args) {
-        Product product1 = new Product(25, 20.0, "Jamón");
-        System.out.println(product1.getName());
-        System.out.println(product1.getPrice());
+        Worker worker = new Worker(40, 12.50, "Marco");
+        System.out.println(worker.getFullName());
+        System.out.println(worker.getSalary());
     }
 }
